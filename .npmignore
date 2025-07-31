@@ -1,0 +1,22 @@
+# Development
+*.test.js
+*.spec.js
+__tests__/
+test/
+tests/
+coverage/
+.nyc_output/
+
+# Config
+.eslintrc*
+.prettierrc*
+.editorconfig
+.github/
+.husky/
+jest.config.*
+tsconfig*.json
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db

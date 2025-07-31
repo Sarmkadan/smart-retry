@@ -1,0 +1,38 @@
+{
+  "name": "@sarmkadan/smart-retry",
+  "version": "1.0.0",
+  "description": "Production retry with exponential backoff, jitter, circuit breaker, abort signal support",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "license": "MIT",
+  "homepage": "https://sarmkadan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/smart-retry"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/smart-retry/issues"
+  },
+  "keywords": [
+    "retry",
+    "backoff",
+    "circuit-breaker",
+    "resilience",
+    "fetch",
+    "error-handling",
+    "exponential-backoff",
+    "jitter",
+    "fault-tolerance",
+    "rate-limit"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "sideEffects": false
+}
